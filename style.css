@@ -1,6 +1,10 @@
 :root {
  --bg-color:#F5F5F5;
  --text-color:black;
+ --skill-cont:#ffffff;
+ --circle-clr:#c5d7eb;
+ --btn-clr:#3B82F6;
+ 
 }
 
 body{
@@ -13,6 +17,9 @@ body{
 body.dark{
    --bg-color: #121212;
     --text-color: white;
+    --skill-cont:#121212;
+    --circle-clr:#121212;
+    --btn-clr:#121212;
 }
 html{
     scroll-behavior: smooth;
@@ -83,7 +90,7 @@ nav > h2{
     background-color: #3B82F6;
     padding: 15px 20px;
     border: none;
-    color: #FFFFFF;
+    color: var(--text-color);
     border-radius:20px ;
     cursor: pointer;
     transition: all 0.4s ease;
@@ -96,16 +103,13 @@ nav > h2{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color:#ffffff;
+    background-color:var(--skill-cont);
     width: 100%;  
     animation: nameFloatIn 0.8s ease-out backwards;  
     color: var(--text-color);
     background-color: var(--bg-color);
 }
-.name-container.dark{
-    --bg-color: #121212;
-    --text-color: white;
-}
+
 @keyframes nameFloatIn{
     from {
         opacity: 0;
@@ -206,7 +210,7 @@ transition: all 0.3s ease;
     display: grid;
     grid-template-columns:1fr 1.2fr;
     gap: 60px;
-    background-color:#ffffff;
+    background-color:var(--skill-cont);
 }
 #Skills{
     background-color: var(--bg-color);
@@ -215,20 +219,14 @@ transition: all 0.3s ease;
 }
 
 .circle-box{
-    background-color: #c5d7eb;
+    background-color: var(--circle-clr);
     border-radius: 12px;
     color: var(--text-color);
     
 }
-#Skills.dark{
-       --bg-color: #121212;
-    --text-color: white;
-}
 
-#Skills.dark .circle-box{
-       --bg-color: #121212;
-    --text-color: white;
-}
+
+
 .circle-box:hover{
     transform: translateY(-3px);
     transition: all 0.4s ease-in;
@@ -283,43 +281,24 @@ animation-range: entry 0;
 .nav > ul{
     justify-content: space-between;
 }
-#dark-mode{
-    border-radius: 50%;
+#theme{
+    border-radius: 80%;
     border: none;
-    background-color: #3B82F6;
-    color: black;
-    font-size: 1.1rem;
-    margin-right: 10px;
+    background-color:  rgba(255, 255, 255, 0.6);
+    color: var(--text-color);
+    font-size: 1rem;
+    margin-right: 40px;
     cursor: pointer;
-    height: 30px;
-    width: 30px;
+    height: 20px;
+    width: 20px;
     transition: all 0.2s ease;
 }
-#dark-mode:hover{
-    background-color: #2563EB;
-    transform: scale(2px);
+#theme:hover{
+  
+    transform: translateY(-2px);
 }
-#light-mode{
-    border-radius: 50%;
-    border: none;
-    background-color: #3B82F6;
-    color: white;
-    font-size: 1.1rem;
-    margin-right: 10px;
-    cursor: pointer;
-    height: 30px;
-    width: 30px;
-    transition: all 0.2s ease;
+
+.skill-set{
+    background-color: var(--bg-color);
+    color: var(--text-color);
 }
-#light-mode:hover{
-    background-color: #2563EB;
-    transform: scale(2px);
-}
-#theme-switch{
-    height: 50px;
-    width: 50px;
-    padding: 0;
-    border-radius: 50%;
-    background-color: var(--base-variant);
-}
-#theme-switch button:

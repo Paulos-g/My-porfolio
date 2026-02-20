@@ -1,12 +1,24 @@
+const darkBtn = document.getElementById("theme");
 
-const darkBtn = document.getElementById("dark-mode");
-const nameContainer= document.querySelector(".name-container");
-const skillContainer=document.getElementById("Skills");
  
 darkBtn.addEventListener("click", function () {
+      // toggle dark mode on body
   document.body.classList.toggle("dark");
-  nameContainer.classList.toggle("dark");
-  skillContainer.classList.toggle("dark");
+   
+  //icon
+  const icon=document.querySelector("i");
+
+  if(document.body.classList.contains("dark")){
+    
+    //if it is dark show sun icon
+    icon.classList.remove("fa-moon");
+    icon.classList.add("fa-sun");
+  }
+  else{
+    // if it is light show daek icon
+    icon.classList.remove("fa-sun");
+    icon.classList.add("fa-moon");
+  }
   
 
 });
