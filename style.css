@@ -1,7 +1,18 @@
+:root {
+ --bg-color:#F5F5F5;
+ --text-color:black;
+}
+
 body{
-    background-color: #F5F5F5;
+    background-color: var(--bg-color);
     padding-top: 60px;
-    font-family: 'Poppins', sans-serif;;
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-color);
+    transition: all 0.2s ease;
+}
+body.dark{
+   --bg-color: #121212;
+    --text-color: white;
 }
 html{
     scroll-behavior: smooth;
@@ -88,9 +99,12 @@ nav > h2{
     background-color:#ffffff;
     width: 100%;  
     animation: nameFloatIn 0.8s ease-out backwards;  
-  
-
-
+    color: var(--text-color);
+    background-color: var(--bg-color);
+}
+.name-container.dark{
+    --bg-color: #121212;
+    --text-color: white;
 }
 @keyframes nameFloatIn{
     from {
@@ -194,10 +208,26 @@ transition: all 0.3s ease;
     gap: 60px;
     background-color:#ffffff;
 }
+#Skills{
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    
+}
+
 .circle-box{
     background-color: #c5d7eb;
     border-radius: 12px;
+    color: var(--text-color);
     
+}
+#Skills.dark{
+       --bg-color: #121212;
+    --text-color: white;
+}
+
+#Skills.dark .circle-box{
+       --bg-color: #121212;
+    --text-color: white;
 }
 .circle-box:hover{
     transform: translateY(-3px);
@@ -257,7 +287,7 @@ animation-range: entry 0;
     border-radius: 50%;
     border: none;
     background-color: #3B82F6;
-    color: white;
+    color: black;
     font-size: 1.1rem;
     margin-right: 10px;
     cursor: pointer;
@@ -269,3 +299,27 @@ animation-range: entry 0;
     background-color: #2563EB;
     transform: scale(2px);
 }
+#light-mode{
+    border-radius: 50%;
+    border: none;
+    background-color: #3B82F6;
+    color: white;
+    font-size: 1.1rem;
+    margin-right: 10px;
+    cursor: pointer;
+    height: 30px;
+    width: 30px;
+    transition: all 0.2s ease;
+}
+#light-mode:hover{
+    background-color: #2563EB;
+    transform: scale(2px);
+}
+#theme-switch{
+    height: 50px;
+    width: 50px;
+    padding: 0;
+    border-radius: 50%;
+    background-color: var(--base-variant);
+}
+#theme-switch button:
