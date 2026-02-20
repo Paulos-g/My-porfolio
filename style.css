@@ -9,7 +9,6 @@ html{
 
 nav{
     background-color: rgba(255, 255, 255, 0.6);
-
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -21,7 +20,6 @@ nav{
     left: 0;
     width: 99%;
     z-index: 1000;
-    
     transform: translateY(-30px);
     animation: navSlideDown 0.8s ease forward;
 } 
@@ -251,4 +249,23 @@ animation-range: entry 0;
 .nav-2 ul a{
     list-style: none;
     text-decoration: none;
+}
+.nav > ul{
+    justify-content: space-between;
+}
+#dark-mode{
+    border-radius: 50%;
+    border: none;
+    background-color: #3B82F6;
+    color: white;
+    font-size: 1.1rem;
+    margin-right: 10px;
+    cursor: pointer;
+    height: 30px;
+    width: 30px;
+    transition: all 0.2s ease;
+}
+#dark-mode:hover{
+    background-color: #2563EB;
+    transform: scale(2px);
 }
