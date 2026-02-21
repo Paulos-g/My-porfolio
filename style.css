@@ -189,12 +189,11 @@ transition: all 0.3s ease;
     }
     .nav{
         display: flex;
-        
         flex-direction: column;
         flex-wrap: wrap;
-        
-        padding-top: 5px;
+        padding-top: 2px;
         padding-bottom: 0;
+        margin-top: 0;
     }
     .picture{
         display: none;
@@ -282,10 +281,10 @@ animation-range: entry 0;
     justify-content: space-between;
 }
 #theme{
-    border-radius: 80%;
+    border-radius: 50%;
     border: none;
-    background-color:  rgba(255, 255, 255, 0.6);
-    color: var(--text-color);
+    background: none;
+    color: black;
     font-size: 1rem;
     margin-right: 40px;
     cursor: pointer;
@@ -301,4 +300,7 @@ animation-range: entry 0;
 .skill-set{
     background-color: var(--bg-color);
     color: var(--text-color);
+}
+h2{
+    color: var(--text-color)!important;
 }

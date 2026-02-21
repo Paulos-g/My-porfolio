@@ -13,11 +13,13 @@ darkBtn.addEventListener("click", function () {
     //if it is dark show sun icon
     icon.classList.remove("fa-moon");
     icon.classList.add("fa-sun");
+    icon.style.color="white";
   }
   else{
     // if it is light show daek icon
     icon.classList.remove("fa-sun");
     icon.classList.add("fa-moon");
+    icon.style.color="black";
   }
   
 
