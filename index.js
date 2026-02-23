@@ -20,6 +20,7 @@ darkBtn.addEventListener("click", function () {
     icon.classList.remove("fa-sun");
     icon.classList.add("fa-moon");
     icon.style.color="black";
+    
   }
   
 
