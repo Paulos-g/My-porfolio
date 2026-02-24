@@ -205,12 +205,6 @@ i.bx {
   color: var(--text-color);
 }
 
-.circle-box {
-  background-color: var(--circle-clr);
-  border-radius: 12px;
-  color: var(--text-color);
-}
-
 .circle-box:hover {
   transform: translateY(-3px);
   transition: all 0.4s ease-in;
@@ -253,6 +247,7 @@ i.bx {
   display: flex;
   text-decoration: none;
   justify-content: center;
+  font-size: 1.1rem;
 }
 .nav-2 ul a {
   list-style: none;
@@ -283,4 +278,13 @@ i.bx {
 }
 h2 {
   color: var(--text-color) !important;
+}
+.circle-grid i {
+  font-size: 4.5rem;
+  margin-left: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.circle-grid i:hover {
+  transform: translateY(-2px);
 }
