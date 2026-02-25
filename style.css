@@ -243,18 +243,18 @@ i.bx {
   animation-timeline: view();
   animation-range: entry 0;
 }
-.nav-2 {
+.navigation-2 {
   display: flex;
   text-decoration: none;
   justify-content: center;
   font-size: 1.1rem;
+  margin-right: 80px;
 }
-.nav-2 ul a {
+.navigation-2 ul a {
   list-style: none;
   text-decoration: none;
 }
-.nav > ul {
-  justify-content: space-between;
+.navigation-2 li {
 }
 #theme {
   border-radius: 50%;
@@ -287,4 +287,13 @@ h2 {
 }
 .circle-grid i:hover {
   transform: translateY(-2px);
+}
+.project-box {
+  margin-top: 100px;
+}
+.navigation-2 + h2 {
+  text-align: center;
+}
+.project-image {
+  border-radius: 20px;
 }
