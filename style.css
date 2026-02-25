@@ -297,3 +297,22 @@ h2 {
 .project-image {
   border-radius: 20px;
 }
+
+.project-container {
+  display: flex;
+  justify-content: space-between;
+}
+.project-image a:nth-child(3) {
+  color: #2563eb;
+  text-decoration: none;
+  font-size: 1.05rem;
+}
+.project-img a:nth-child(3) {
+  color: #2563eb;
+  text-decoration: none;
+  font-size: 1.05rem;
+  transition: all 0.3s ease;
+}
+.project-img a:nth-child(3):hover {
+  color: #f59e0b;
+}
