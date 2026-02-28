@@ -1,4 +1,6 @@
-const darkBtn = document.getElementById("theme");
+const darkBtn = document.querySelector(".theme");
+const hamburger = document.getElementById("hamburger");
+const navLinks = document.querySelector(".nav-links");
 
 darkBtn.addEventListener("click", function () {
   // toggle dark mode on body
@@ -18,4 +20,9 @@ darkBtn.addEventListener("click", function () {
     icon.classList.add("fa-moon");
     icon.style.color = "black";
   }
+});
+// hamburger menu
+hamburger.addEventListener("click", function () {
+  navLinks.classList.toggle("active");
+  darkBtn.classList.toggle("active");
 });

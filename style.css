@@ -173,6 +173,11 @@ i.bx {
 #hamburger {
   display: none;
 }
+.nav-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
 @media (max-width: 768px) {
   .icon {
     display: flex;
@@ -192,20 +197,31 @@ i.bx {
     transition: all 0.2s ease;
     display: block;
   }
+  .nav-links {
+    display: none;
+    color: var(--text-color);
+    background-color: none;
+    flex-direction: column;
+    width: 200px;
+    right: 60px;
+    padding: 20px;
+    transition: all 0.3s step-end;
+  }
+  .nav-links.active {
+    display: flex;
+    transition: all 0.3s step-end;
+  }
   #hamburger:hover {
     color: gray;
   }
 
-  .nav ul {
+  .theme {
     display: none;
+    color: var(--text-color);
     flex-direction: column;
-    position: absolute;
-    background-color: white;
-    width: 200px;
-    padding: 20px;
   }
-  #theme {
-    display: none;
+  .theme.active {
+    display: flex;
   }
 
   .picture {
@@ -282,7 +298,7 @@ i.bx {
   text-decoration: none;
 }
 
-#theme {
+.theme {
   border-radius: 50%;
   border: none;
   background: none;
