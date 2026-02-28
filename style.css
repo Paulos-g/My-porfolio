@@ -14,11 +14,11 @@ body {
   transition: all 0.2s ease;
 }
 body.dark {
-  --bg-color: #121212;
+  --bg-color: #1e1e1e;
   --text-color: white;
-  --skill-cont: #121212;
+  --skill-cont: #1e1e1e;
   --circle-clr: #121212;
-  --btn-clr: #121212;
+  --btn-clr: #1e1e1e;
 }
 html {
   scroll-behavior: smooth;
@@ -184,6 +184,9 @@ i.bx {
     flex-direction: column;
     align-items: center;
     gap: 12px;
+  }
+  .recognition-container {
+    flex-direction: column;
   }
   #hamburger {
     border: none;
@@ -358,4 +361,12 @@ h2 {
 }
 .project-img a:nth-child(3):hover {
   color: #f59e0b;
+}
+.project-container + h2 {
+  text-align: center;
+}
+.recognition-container {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 20px;
 }
