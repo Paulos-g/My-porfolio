@@ -208,7 +208,7 @@ i.bx {
     width: 200px;
     right: 60px;
     padding: 20px;
-    transition: all 0.3s step-end;
+    scroll-behavior: smooth;
   }
   .nav-links.active {
     display: flex;
