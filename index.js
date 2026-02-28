@@ -1,11 +1,4 @@
 const darkBtn = document.getElementById("theme");
-const hamburger = document.getElementById("hamburger");
-const navLinks = document.querySelector(".nav-links");
-
-hamburger.addEventListener("click", () => {
-  navLinks.classList.toggle("active");
-  hamburger.classList.toggle("open");
-});
 
 darkBtn.addEventListener("click", function () {
   // toggle dark mode on body
