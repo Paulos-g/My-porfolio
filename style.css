@@ -342,6 +342,8 @@ h2 {
 }
 .project-image {
   border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+  transition: all 0.3s ease;
 }
 
 .project-container {
@@ -357,16 +359,28 @@ h2 {
   color: #2563eb;
   text-decoration: none;
   font-size: 1.05rem;
-  transition: all 0.3s ease;
+  transition: all 0.5s ease;
 }
 .project-img a:nth-child(3):hover {
   color: #f59e0b;
 }
-.project-container + h2 {
+.project-image:hover {
+  transform: scale(1.05);
+}
+#Certificate h2 {
   text-align: center;
+  color: #2563eb !important;
 }
 .recognition-container {
   display: flex;
   justify-content: space-evenly;
   gap: 20px;
+}
+.certified-img {
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+  transition: all 0.5s ease-out;
+}
+.certified-img:hover {
+  transform: scale(1.05);
 }
