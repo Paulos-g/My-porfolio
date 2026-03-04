@@ -426,3 +426,7 @@ h2 {
 .btn i {
   font-size: 1.2rem;
 }
+.email-section {
+  display: flex;
+  flex-direction: column;
+}
