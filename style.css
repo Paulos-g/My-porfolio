@@ -1,9 +1,9 @@
 :root {
-  --bg-color: #f5f5f5;
-  --text-color: black;
+  --bg-color: #01051a;
+  --text-color: #eaeaea;
   --skill-cont: #ffffff;
-  --circle-clr: #c5d7eb;
-  --btn-clr: #3b82f6;
+  --button-text: #01051a;
+  --emerald-clr: #3cad5c;
 }
 
 body {
@@ -12,13 +12,6 @@ body {
   font-family: "Poppins", sans-serif;
   color: var(--text-color);
   transition: all 0.2s ease;
-}
-body.dark {
-  --bg-color: #1e1e1e;
-  --text-color: white;
-  --skill-cont: #1e1e1e;
-  --circle-clr: #121212;
-  --btn-clr: #1e1e1e;
 }
 html {
   scroll-behavior: smooth;
@@ -48,14 +41,14 @@ li {
   display: inline-block;
 }
 li a {
-  margin-left: 40px;
+  margin-left: 30px;
   transition: all 0.4s ease;
 }
 li a:hover {
-  color: #f59e0b;
+  color: var(--emerald-clr);
 }
 nav ul a {
-  color: #2563eb;
+  color: #eaeaea;
   text-decoration: none;
   font-size: 1.05rem;
 }
@@ -77,16 +70,16 @@ nav > h2 {
   font-family: "Roboto", sans-serif;
   font-weight: 500;
   text-transform: uppercase;
-  background-color: #3b82f6;
+  background-color: var(--emerald-clr);
   padding: 15px 20px;
   border: none;
-  color: var(--text-color);
+  color: var(--button-text);
   border-radius: 20px;
   cursor: pointer;
   transition: all 0.4s ease;
 }
 .btn:hover {
-  background-color: #2563eb;
+  background-color: #294f34;
 }
 .name-container {
   display: flex;
@@ -111,7 +104,7 @@ nav > h2 {
 }
 
 .my {
-  color: #f59e0b;
+  color: var(--emerald-clr);
   font-weight: bold;
   font-size: 4rem;
   font-family: "Sacramento", cursive;
@@ -147,12 +140,13 @@ h2 + h1 {
 }
 i.bx {
   font-size: 80px;
-  color: #4a90e2;
+  color: var(--emerald-clr);
 }
 .icon {
   display: flex;
   justify-content: space-around;
   align-items: flex-start;
+  background-color: var(--bg-color) !important;
 }
 .box-text {
   display: flex;
@@ -234,12 +228,21 @@ i.bx {
     display: flex;
     flex-direction: column;
   }
+
+  #download {
+    display: none;
+  }
+  .contact-container {
+    width: 90% !important;
+    height: auto !important;
+    margin: 0 !important;
+  }
 }
 .skills-container {
   display: grid;
   grid-template-columns: 1fr 1.2fr;
   gap: 60px;
-  background-color: var(--skill-cont);
+  background-color: var(--bg-color);
 }
 #Skills {
   background-color: var(--bg-color);
@@ -261,7 +264,7 @@ i.bx {
 }
 .sub-topics {
   text-align: center;
-  color: #2563eb;
+  color: var(--emerald-clr);
 }
 #Skills + h3 + h1 {
   text-align: center;
@@ -300,19 +303,6 @@ i.bx {
   text-decoration: none;
 }
 
-.theme {
-  border-radius: 50%;
-  border: none;
-  background: none;
-  color: black;
-  font-size: 1rem;
-  margin-right: 40px;
-  cursor: pointer;
-  height: 20px;
-  width: 20px;
-  transition: all 0.2s ease;
-}
-
 #theme:hover {
   transform: translateY(-2px);
 }
@@ -320,10 +310,19 @@ i.bx {
 .skill-set {
   background-color: var(--bg-color);
   color: var(--text-color);
+  position: relative;
+}
+#download {
+  bottom: 0;
+  right: 0;
+  position: absolute;
+  margin-bottom: 40px;
+  margin-right: 400px;
 }
 h2 {
-  color: var(--text-color) !important;
+  color: #eaeaea !important;
 }
+
 .circle-grid i {
   font-size: 4.5rem;
   margin-left: 10px;
@@ -349,12 +348,12 @@ h2 {
   justify-content: space-evenly;
 }
 .project-image a:nth-child(3) {
-  color: #2563eb;
+  color: var(--text-color);
   text-decoration: none;
   font-size: 1.05rem;
 }
 .project-img a:nth-child(3) {
-  color: #2563eb;
+  color: var(--emerald-clr);
   text-decoration: none;
   font-size: 1.05rem;
   transition: all 0.5s ease;
@@ -367,7 +366,7 @@ h2 {
 }
 #Certificate h2 {
   text-align: center;
-  color: #2563eb !important;
+  color: var(--emerald-clr) !important;
 }
 .recognition-container {
   display: flex;
@@ -381,4 +380,49 @@ h2 {
 }
 .certified-img:hover {
   transform: scale(1.05);
+}
+.navigation-2 ul li a {
+  color: var(--text-color);
+}
+.navigation-2 ul li a:hover {
+  color: #294f34;
+  transition: all 0.3s ease;
+}
+#Service h2 {
+  color: var(--emerald-clr) !important;
+}
+.contact {
+  display: flex;
+  gap: 400px;
+}
+.contact-container {
+  background-color: #3c3d37;
+  width: 600px;
+  height: 650px;
+  border-radius: 20px;
+  margin-left: 40px;
+}
+.contact-container h2 {
+  color: var(--emerald-clr) !important;
+  margin-left: 30px;
+}
+.user-detail input {
+  height: 60px;
+  width: 60%;
+  margin: 20px;
+  background-color: rgba(0, 0, 0, 0.242);
+  border-radius: 10px;
+}
+.message input {
+  height: 100px;
+  width: 60%;
+  margin-left: 19px;
+  background-color: rgba(0, 0, 0, 0.242);
+  border-radius: 10px;
+}
+.inquiry {
+  margin-bottom: 20px;
+}
+.btn i {
+  font-size: 1.2rem;
 }
