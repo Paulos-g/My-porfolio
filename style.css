@@ -237,6 +237,11 @@ i.bx {
     height: auto !important;
     margin: 0 !important;
   }
+  .contact {
+    display: flex;
+    flex-direction: column;
+    gap: 100px !important;
+  }
 }
 .skills-container {
   display: grid;
@@ -426,7 +431,40 @@ h2 {
 .btn i {
   font-size: 1.2rem;
 }
-.email-section {
+.Initiate {
+  color: var(--emerald-clr);
+}
+.Initiate-container {
+  font-size: 2.3rem;
+}
+.container {
   display: flex;
   flex-direction: column;
+  gap: 25px;
+  max-width: 300px;
+}
+.card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 25px;
+  border-radius: 20px;
+  background-color: #111a2e;
+  border: 1px solid #1f2a44;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #3cad5c;
+}
+.contact-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 15px;
+  background: #0b1120;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 22px;
 }
