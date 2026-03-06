@@ -1,6 +1,7 @@
 const hamburger = document.getElementById("hamburger");
 const navLinks = document.querySelector(".nav-links");
 const navlink = document.querySelectorAll(".nav-links a");
+const year = document.getElementById("date");
 
 // hamburger menu
 hamburger.addEventListener("click", function () {
@@ -13,3 +14,6 @@ navlink.forEach((link) => {
     navLinks.classList.remove("active");
   });
 });
+
+const currentYear = new Date().getFullYear();
+year.textContent = currentYear;
