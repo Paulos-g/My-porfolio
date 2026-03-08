@@ -534,3 +534,11 @@ h2 {
 #detail {
   margin-top: 2px;
 }
+input {
+  color: var(--text-color);
+  font-size: 1.1rem;
+}
+input::placeholder {
+  color: var(--emerald-clr);
+  font-size: 14px;
+}

@@ -43,7 +43,13 @@ function sendEmail() {
   };
   emailjs
     .send("service_nymxupg", "template_0zx5698", params)
-    .alert("Email sent");
+    .then(function () {
+      alert("Email sent !!");
+    })
+    .catch(function (error) {
+      alert("Failed to send email");
+      console.log(error);
+    });
 }
 
 const currentYear = new Date().getFullYear();
