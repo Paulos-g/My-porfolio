@@ -6,6 +6,7 @@ const githubBtn = document.getElementById("githubIcon");
 const instagramBtn = document.getElementById("instagramIcon");
 const linkedInBtn = document.getElementById("linkedinIcon");
 const telegramBtn = document.getElementById("telegramIcon");
+const messageBtn = document.getElementById("messageBtn");
 
 // hamburger menu
 hamburger.addEventListener("click", function () {
@@ -32,6 +33,18 @@ instagramBtn.addEventListener("click", function () {
 telegramBtn.addEventListener("click", function () {
   window.location.href = "https://t.me/Bebi_10";
 });
+
+function sendEmail() {
+  let params = {
+    name: document.getElementById("name").value,
+    email: document.getElementById("email").value,
+    subject: document.getElementById("subject").value,
+    message: document.getElementById("message").value,
+  };
+  emailjs
+    .send("service_nymxupg", "template_0zx5698", params)
+    .alert("Email sent");
+}
 
 const currentYear = new Date().getFullYear();
 year.textContent = currentYear;

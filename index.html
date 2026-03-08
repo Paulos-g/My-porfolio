@@ -16,10 +16,16 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
-
-
-
     <link rel="stylesheet" href="./style.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+    </script>
+    <script type="text/javascript">
+        (function () {
+            emailjs.init({
+                publicKey: "TaKOFcn5usViS-seA",
+            });
+        })();
+    </script>
 </head>
 
 <body>
@@ -60,7 +66,7 @@
 
         </div>
     </section>
-    <a href="#details"><button class="btn">Hire me </button></a>
+    <a href="#details"><button id="detail" class="btn">Hire me </button></a>
 
     <section id="Service" class="reveal">
         <h2>My expertise</h2>
@@ -140,16 +146,17 @@
         </div>
     </section>
 
+    <section id="all">
+        <h3 class="sub-topics">Creative Work</h3>
+        <h1>Check My Projects</h1>
 
-    <h3 class="sub-topics">Creative Work</h3>
-    <h1>Check My Projects</h1>
-
-    <div class="navigation-2">
-        <ul>
-            <li> <a href="#all">All</a></li>
-            <li><a href="#Certificate">Certificate</a></li>
-            <li><a href="#project">Projects</a></li>
-        </ul>
+        <div class="navigation-2">
+            <ul>
+                <li> <a href="#all">All</a></li>
+                <li><a href="#Certificate">Certificate</a></li>
+                <li><a href="#project">Projects</a></li>
+            </ul>
+    </section>
 
 
 
@@ -195,14 +202,15 @@
                 <div class="input-container">
 
                     <div class="user-detail">
-                        <input type="text" name="" class="name" placeholder="Firstname" required>
-                        <input type="text" name="" class="name" placeholder="Email" required>
-                        <input type="text" name="" class="name" placeholder="Subject">
+                        <input type="text" name="" class="name" id="name" placeholder="Firstname" required>
+                        <input type="text" name="" class="name" id="email" placeholder="Email" required>
+                        <input type="text" name="" class="name" id="subject" placeholder="Subject">
                     </div>
                     <div class="message">
-                        <input type="text" class="inquiry" placeholder="Inquiry Message">
+                        <input type="text" class="inquiry" id="message" placeholder="Inquiry Message">
                     </div>
-                    <button class="btn"><i class="fa-regular fa-paper-plane"></i>Send Message </button>
+                    <button class="btn" onclick="sendEmail()"><i class="fa-regular fa-paper-plane"></i>Send Message
+                    </button>
                 </div>
 
             </div>
@@ -221,7 +229,7 @@
                         </div>
                     </div>
                     <div class="card">
-                        <div class="contact-icon" id="githubIcon"><i class="fa-brands fa-github "></i>
+                        <div class="contact-icon"><i class="fa-brands fa-github "></i>
 
                         </div>
 
