@@ -21,7 +21,7 @@ navlink.forEach((link) => {
 });
 
 githubBtn.addEventListener("click", function () {
-  window.location.href = "https://github.com/paulos23-coder";
+  window.location.href = "https://github.com/Paulos-g";
 });
 
 linkedInBtn.addEventListener("click", function () {
